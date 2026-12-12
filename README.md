@@ -632,7 +632,6 @@ Tel.: +49 (0) 151 59156639<br>
 E-Mail: Anfrage@Michael-Gahn.de
 
 **Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:**  
-Steuernummer: 223/222/02451  
 Ust-ID: DE288143343
 
 <!-- MGD-USAGE-SUPPORT:START -->
@@ -669,7 +668,6 @@ Tel.: +49 (0) 151 59156639
 E-Mail: Anfrage@Michael-Gahn.de
 
 Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:  
-Steuernummer: 223/222/02451  
 Ust-ID: DE288143343
 
 Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.
